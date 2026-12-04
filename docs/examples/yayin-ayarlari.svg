@@ -72,10 +72,12 @@
 <text x="293.5" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Durdur</text>
 <rect x="372" y="539" width="202" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
 <text x="473.0" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Windows Servisi Oluştur</text>
+<rect x="372" y="584" width="202" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="473.0" y="605" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Servisi Kaldır</text>
 <rect x="584" y="539" width="165" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
 <text x="666.5" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Günlüğü Aç</text>
 <rect x="649" y="584" width="100" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
 <text x="659" y="605" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Türkçe</text>
 <text x="737" y="605" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
-<text x="551" y="606" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Dil / Language</text>
+<text x="645" y="578" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Dil / Language</text>
 </svg>
