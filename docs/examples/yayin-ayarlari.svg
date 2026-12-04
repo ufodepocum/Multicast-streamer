@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 727" role="img">
+<title>Ufuk Multicast Streamer – temsili ekran</title>
+<defs><linearGradient id="case" x2="0" y2="1"><stop stop-color="#4a575a"/><stop offset="1" stop-color="#20272a"/></linearGradient></defs>
+<rect x="0" y="0" width="820" height="727" rx="14" fill="#eff3f2" stroke="none"/>
+<rect x="22" y="18" width="776" height="670" rx="19" fill="url(#case)" stroke="#596a6d"/>
+<rect x="34" y="30" width="752" height="643" rx="12" fill="#10191b" stroke="none"/>
+<rect x="44" y="40" width="732" height="621" rx="7" fill="#eff4f1" stroke="none"/>
+<rect x="59" y="57" width="23" height="16" rx="3" fill="#204d4a" stroke="none"/>
+<path d="M68 60L68 70L76 65Z" fill="#b5f1e8"/>
+<text x="93" y="73" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Ufuk Multicast Streamer</text>
+<text x="758" y="70" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end">—    ×</text>
+<rect x="358.0" y="688" width="104" height="7" rx="3" fill="#354345" stroke="none"/>
+<text x="410.0" y="715" fill="#415457" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="middle">Temsili ekran / Illustrative view</text>
+<text x="64" y="112" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Medya bağlantısı veya dosyası</text>
+<rect x="433" y="92" width="316" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="443" y="113" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">FFmpeg · Ayarlanabilir</text>
+<text x="737" y="113" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<rect x="64" y="124" width="349" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="74" y="145" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start"></text>
+<rect x="423" y="124" width="149" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="497.5" y="145" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Dosya Seç…</text>
+<rect x="582" y="124" width="167" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="665.5" y="145" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Kanal Listesi</text>
+<text x="64" y="182" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Multicast IP adresi</text>
+<rect x="64" y="190" width="226" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="74" y="211" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">239.1.1.80</text>
+<text x="306" y="182" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">UDP portu</text>
+<rect x="306" y="190" width="139" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="316" y="211" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">1234</text>
+<text x="461" y="182" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Tampon (saniye)</text>
+<rect x="461" y="190" width="288" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="471" y="211" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">30</text>
+<text x="64" y="246" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">FFmpeg yayın başlamadan önce tamponu doldurur.</text>
+<text x="64" y="278" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Çözünürlük · 25 FPS</text>
+<rect x="64" y="286" width="226" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="74" y="307" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">720p · 1280 × 720</text>
+<text x="278" y="307" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="306" y="278" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Video bit hızı</text>
+<rect x="306" y="286" width="139" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="316" y="307" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">2500</text>
+<text x="461" y="278" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Görüntü kodlayıcısı</text>
+<rect x="461" y="286" width="288" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="471" y="307" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">H.264 Main</text>
+<text x="737" y="307" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="64" y="345" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Ses kodlayıcısı</text>
+<rect x="64" y="353" width="226" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="74" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">AAC · 128 kbit/sn</text>
+<text x="278" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="306" y="345" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">İşlemci / ekran kartı</text>
+<rect x="306" y="353" width="213" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="316" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">CPU</text>
+<text x="507" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="535" y="345" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Kodlama hızı</text>
+<rect x="535" y="353" width="214" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="545" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Dengeli</text>
+<text x="737" y="374" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<rect x="64" y="410" width="14" height="14" rx="3" fill="#ffffff" stroke="#9caead"/>
+<text x="87" y="422" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">FFmpeg’e normalin üstünde işlem önceliği ver</text>
+<rect x="584" y="401" width="165" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="666.5" y="422" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Eski TV Ayarları</text>
+<rect x="64" y="452" width="177" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="152.5" y="473" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">FFmpeg Seç…</text>
+<rect x="584" y="452" width="165" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="666.5" y="473" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Multicast Test</text>
+<rect x="163" y="494" width="273" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="173" y="515" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">İlk ses parçası</text>
+<text x="424" y="515" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="64" y="514" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Yayın sesi</text>
+<rect x="64" y="539" width="150" height="31" rx="4" fill="#214d4d" stroke="#214d4d"/>
+<text x="139.0" y="560" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Yayınla</text>
+<rect x="225" y="539" width="137" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="293.5" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Durdur</text>
+<rect x="372" y="539" width="202" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="473.0" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Windows Servisi Oluştur</text>
+<rect x="584" y="539" width="165" height="31" rx="4" fill="#e3e9e7" stroke="#9caead"/>
+<text x="666.5" y="560" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Günlüğü Aç</text>
+<rect x="649" y="584" width="100" height="31" rx="4" fill="#ffffff" stroke="#9caead"/>
+<text x="659" y="605" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Türkçe</text>
+<text x="737" y="605" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end">⌄</text>
+<text x="551" y="606" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Dil / Language</text>
+</svg>
