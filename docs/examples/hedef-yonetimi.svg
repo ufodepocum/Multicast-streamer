@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="465" viewBox="0 0 750 465" role="img"><title>Multicast Hedeflerini Yönet – temsili ekran</title><g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="750" height="465" rx="12" fill="#222a33" stroke="none"/>
+<rect x="13" y="13" width="724" height="419" rx="8" fill="#f5f7f6" stroke="#596871"/>
+<rect x="13" y="13" width="724" height="40" rx="8" fill="#e0e7e5" stroke="none"/>
+<text x="31" y="39" font-size="21" font-weight="600" text-anchor="start" fill="#202a32">Multicast Hedeflerini Yönet</text>
+<text x="709" y="37" font-size="20" font-weight="500" text-anchor="end" fill="#202a32">×</text>
+<text x="31" y="78" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Dışa aktarmak veya silmek istediğin hedefleri işaretle.</text>
+<rect x="31" y="105" width="167" height="31" rx="5" fill="#e9eeed" stroke="#859797"/>
+<text x="114.5" y="125" font-size="14" font-weight="600" text-anchor="middle" fill="#202a32">Bu Listeyi Seç</text>
+<rect x="207" y="105" width="178" height="31" rx="5" fill="#27575a" stroke="#859797"/>
+<text x="296.0" y="125" font-size="14" font-weight="600" text-anchor="middle" fill="#fff">M3U Dışa Aktar…</text>
+<rect x="31" y="152" width="686" height="182" rx="5" fill="#fff" stroke="#98a8a8"/>
+<rect x="32" y="153" width="684" height="30" rx="4" fill="#e5edeb" stroke="none"/>
+<text x="65" y="173" font-size="14" font-weight="600" text-anchor="start" fill="#202a32">Kanal</text>
+<text x="394" y="173" font-size="14" font-weight="600" text-anchor="start" fill="#202a32">Multicast hedefi</text>
+<text x="590" y="173" font-size="14" font-weight="600" text-anchor="start" fill="#202a32">Liste</text>
+<rect x="32" y="184" width="684" height="31" rx="0" fill="#eaf4f2" stroke="none"/>
+<rect x="42" y="192" width="15" height="15" rx="3" fill="#326568" stroke="#5e7d7d"/>
+<text x="49.5" y="204" font-size="13" font-weight="600" text-anchor="middle" fill="#fff">✓</text>
+<text x="65" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Örnek Haber</text>
+<text x="394" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">239.1.1.80:1234</text>
+<text x="590" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Liste 1</text>
+<rect x="32" y="217" width="684" height="31" rx="0" fill="#eaf4f2" stroke="none"/>
+<rect x="42" y="225" width="15" height="15" rx="3" fill="#326568" stroke="#5e7d7d"/>
+<text x="49.5" y="237" font-size="13" font-weight="600" text-anchor="middle" fill="#fff">✓</text>
+<text x="65" y="238" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Örnek Kültür</text>
+<text x="394" y="238" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">239.1.1.81:1234</text>
+<text x="590" y="238" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Liste 1</text>
+<rect x="42" y="258" width="15" height="15" rx="3" fill="#fff" stroke="#5e7d7d"/>
+<text x="65" y="271" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Örnek Duyuru</text>
+<text x="394" y="271" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">239.1.1.82:1234</text>
+<text x="590" y="271" font-size="14" font-weight="400" text-anchor="start" fill="#202a32">Liste 1</text>
+<text x="31" y="358" font-size="13" font-weight="400" text-anchor="start" fill="#202a32">2 hedef seçildi. Seçim yoksa tüm hedefler dışa aktarılır.</text>
+<rect x="31" y="390" width="135" height="31" rx="5" fill="#e9eeed" stroke="#859797"/>
+<text x="98.5" y="410" font-size="14" font-weight="600" text-anchor="middle" fill="#202a32">Tümünü Seç</text>
+<rect x="174" y="390" width="145" height="31" rx="5" fill="#e9eeed" stroke="#859797"/>
+<text x="246.5" y="410" font-size="14" font-weight="600" text-anchor="middle" fill="#202a32">Seçimi Temizle</text>
+<rect x="422" y="390" width="183" height="31" rx="5" fill="#e9eeed" stroke="#859797"/>
+<text x="513.5" y="410" font-size="14" font-weight="600" text-anchor="middle" fill="#202a32">Seçilenleri Sil</text>
+<rect x="613" y="390" width="104" height="31" rx="5" fill="#e9eeed" stroke="#859797"/>
+<text x="665.0" y="410" font-size="14" font-weight="600" text-anchor="middle" fill="#202a32">Kapat</text>
+<text x="375" y="452" font-size="13" font-weight="400" text-anchor="middle" fill="#dce3e5">2.2.0 · Temsili ekran / Illustrative view</text>
+</g></svg>

@@ -1,37 +1,64 @@
 # Ufuk Multicast Streamer
 
-Windows x64 uygulaması. M3U8, doğrudan HTTP(S) medya bağlantılarını ve MP4, AVI, MKV gibi yerel video dosyalarını UDP multicast olarak yayınlar. YouTube bağlantıları için paket içindeki yt-dlp kullanılır. Arayüz Türkçe ve İngilizcedir.
+Windows x64 için UDP multicast yayın aracı. Otel ve kurum IPTV ağlarında geçici yedek yayın açmak, multicast hattını test etmek ve TV'lere duyuru yayını göndermek için kullanılabilir. Arayüz Türkçe ve İngilizcedir.
 
-Windows x64 app for streaming M3U8, direct HTTP(S) media links and local video files such as MP4, AVI and MKV over UDP multicast. YouTube URLs are resolved with the bundled yt-dlp. The interface is available in English and Turkish.
+[Windows x64 ZIP indir / Download](https://github.com/ufodepocum/Multicast-streamer/releases/latest)
 
-[Windows x64 indir / Download](https://github.com/ufodepocum/MulticastYayin/releases)
+## Kullanım
+
+ZIP'i çıkarıp EXE'yi açın. Üst panelden bir kanal seçin, kaynağı ve multicast IP ile UDP portunu girin. **Kanalı Kaydet** ayarları saklar. **Yayınla** seçili kanalı, **Tümünü Başlat** kayıtlı kanalları yayına alır. Windows hizmetini kurmak veya kaldırmak için EXE'yi yönetici olarak çalıştırın.
+
+### Düğme kılavuzu / Button guide
+
+| Düğme / Button | İşlev |
+| --- | --- |
+| **M3U Listesi Yükle / Import M3U playlist** | URL'den veya yerel M3U/M3U8 dosyasından kanal listesi açar. Hazır Türkiye listelerinde IPTV-org ve Free-TV seçenekleri vardır. |
+| **Ekran Seç / Select screen** | Bağlı ekranlardan birini kaynak yapar. Ekran yayını uygulama açıkken çalışır. |
+| **JPG Resmi Seç / Choose JPG image** | Bir JPG/JPEG dosyasını sürekli ve sessiz 720p H.264 yayın olarak gönderir. |
+| **Hedefleri Yönet / Manage destinations** | Kanal adı, IP, port ve içe aktarma grubunu gösterir. **Bu Listeyi Seç** bir grubu işaretler. Seçili hedefler silinebilir veya M3U olarak aktarılabilir. |
+| **Kanalı Kaydet / Save channel** ve **Kanalı Sil / Remove channel** | Seçili kanalın ayarlarını kaydeder veya kanal kaydını silip yerel yayını durdurur. |
+| **Yayınla / Start streaming** ve **Durdur / Stop** | Seçili yayını başlatır veya durdurur. |
+| **Tümünü Başlat / Start all** ve **Tümünü Durdur / Stop all** | Kanalları topluca başlatır veya durdurur. |
+| **Dosya Seç / Browse for media** | MP4, AVI ve MKV gibi yerel videoları seçer. Dosya kendi konumundan okunur. |
+| **Kanal Listesi / Channel List** ve **Yayın sesi / Audio track** | Uygun kaynaklarda yayın veya ses parçası seçer. |
+| **FFmpeg Seç / Browse for FFmpeg** | Uygun bir FFmpeg EXE'si seçer. İlk kullanımda paketli araçlar hazırlanır. |
+| **Eski TV Ayarları / Older TV settings** | Tek yayın modunda eski alıcılara yönelik FFmpeg ayarlarını uygular. |
+| **Multicast Test** | IP ve port ile yayını önizler. Ses düzeyi, varsa ses ve altyazı parçaları, kayıt zaman çizelgesi ve tam ekran kontrolleri sunar. |
+| **Windows Servisi Oluştur / Create Windows Service** | Kayıtlı yayınları arka planda başlatır ve Windows açılışında otomatik çalıştırır. Yayın listesi değişirse ayarları kaydedip işlemi tekrar uygulayın. |
+| **Servisi Kaldır / Remove Service** | Arka plan yayınını durdurur ve hizmeti kaldırır. |
+| **Günlüğü Aç / Open Log** | Kaynağın açılması, yayın motoru ve hatalar hakkında günlük gösterir. |
+
+### M3U içe ve dışa aktarma
+
+- **Linki Aç** liste URL'sini, **Dosya Aç** yerel listeyi açar. Hazır listeden **Türkiye (IPTV-org)** veya **Türkiye (Free-TV)** seçildiğinde liste otomatik yüklenir.
+- Kanalları işaretleyin veya **Tümünü Seç** düğmesini kullanın. **Yukarı Taşı / Aşağı Taşı** ile sıralamayı değiştirin. Örneğin başlangıç adresi **239.1.1.80** ve UDP portu **1234** ise hedefler sırayla atanır, dolu hedefler atlanır. Eşleştirmeyi kontrol edip **Seçilenleri Kaydet** ile panele ekleyin.
+- **Hedefleri Yönet → M3U Dışa Aktar** kanal adlarını, multicast IP'lerini ve portlarını kaydeder. Seçim yoksa tüm kayıtlar aktarılır. VLC biçimi **udp://@239.1.1.80:1234**, IPTV biçimi **udp://239.1.1.80:1234** kullanır.
+
+### Yayın ayarları
+
+Kaynak olarak HLS M3U8, HTTP(S) medya, RTSP, YouTube veya yerel dosya kullanılabilir. **VLC · Akıt** yeniden kodlamadan yayın verir. Üst paneldeki **Kopyala** ve **H.264** seçenekleri, akış kopyalama ve yeniden kodlama profillerini açar. Tek yayın modundaki **FFmpeg · Ayarlanabilir** ile çözünürlük, bit hızı, ses, kodlayıcı ve tampon seçilebilir. Tampon **0 saniye** ise gönderim doğrudan başlar.
+
+### English quick start
+
+Extract the Windows x64 ZIP, select a channel, enter a media source and a multicast IP and port, then save and start streaming. **Import M3U playlist** lets you select and reorder channels before saving automatic destination assignments. **Manage destinations → Export M3U** exports the checked channels, or all saved channels when none are checked. Choose the VLC or IPTV format in the save dialog.
 
 ## Örnek ekranlar / Example views
 
-Üst panelde **Tek yayın** ve 01–16 numaralı kanal yuvaları yer alır. Örneklerde temsili multicast adresleri kullanılmıştır.
+Temsili ekranlarda örnek kanal adları ve IP adresleri kullanılmıştır. / These illustrations use sample channel names and IP addresses.
 
-The upper panel lists **Single stream** and channel slots 01–16. The examples use sample multicast addresses.
+![Çoklu kanal paneli ve yayın ayarları](docs/examples/yayin-ayarlari.svg)
 
-![Çoklu kanal paneli ve yayın ayarları / Multi-channel panel and stream settings](docs/examples/yayin-ayarlari.svg)
+![M3U içe aktarma ve multicast hedef önizlemesi](docs/examples/m3u-aktarim.svg)
 
-![Multicast Test ve oynatma kontrolleri / Multicast Test with playback controls](docs/examples/multicast-test.svg)
+![Multicast hedeflerini yönetme ve M3U dışa aktarma](docs/examples/hedef-yonetimi.svg)
 
-## Türkçe
+![Multicast Test ve oynatma kontrolleri](docs/examples/multicast-test.svg)
 
-1. EXE’yi yönetici olarak çalıştırın. Kaynak alanına bağlantıyı yapıştırın veya **Dosya Seç** ile yerel videoyu seçin.
-2. Hedef multicast IP ve UDP portunu girin. **VLC · Akıt** için VLC ayrıca kurulmaz. **FFmpeg · Ayarlanabilir** kullanacaksanız **FFmpeg Seç** ile kendi FFmpeg EXE’nizi gösterin.
-3. **Windows Servisi Oluştur** mevcut ayarları kaydeder, yayını arka planda başlatır ve Windows açılışında arayüzü açmadan otomatik yayın yapar. **Servisi Kaldır** yayını durdurur, hizmeti kaldırır ve kayıtlı ayarları saklar. MP4 gibi yerel dosyalar seçildikleri konumdan okunur. Tampon 0 saniye ise FFmpeg doğrudan gönderir.
+## Paketli araçlar / Bundled tools
 
-## English
+VLC, FFmpeg, yt-dlp ve QuickJS-NG pakete dahildir. Üçüncü taraf bildirimleri gömülü araç arşivindedir. / Third-party notices are included in the embedded tools archive.
 
-1. Run the EXE as administrator. Paste a media URL or choose a local video with **Browse for media**.
-2. Enter the multicast IP and UDP port. VLC is bundled. If you select **FFmpeg · Configurable**, use **Browse for FFmpeg** to select your own FFmpeg executable.
-3. **Create Windows Service** saves the current settings, starts streaming in the background, and restarts it at Windows startup without opening the app. **Remove Service** stops streaming and removes the service while keeping the saved settings. Local files such as MP4 are read from their selected location. A zero-second FFmpeg buffer sends directly over UDP.
-
-## Included components / İçerilen bileşenler
-
-The EXE contains separate upstream executables. Their notices are included in the embedded archive. / EXE, ayrı çalıştırılan bileşenleri ve lisans bildirimlerini kendi arşivinde içerir.
-
-- [VideoLAN VLC 3.0.23 downloads and corresponding source](https://download.videolan.org/pub/videolan/vlc/3.0.23/)
-- [yt-dlp 2026.11.23 binaries, notices and source](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23)
-- [QuickJS-NG v0.18.0 binaries and source](https://github.com/quickjs-ng/quickjs/releases/tag/v0.18.0)
+- [VLC](https://download.videolan.org/pub/videolan/vlc/3.0.23/)
+- [FFmpeg](https://ffmpeg.org/)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+- [QuickJS-NG](https://github.com/quickjs-ng/quickjs)
