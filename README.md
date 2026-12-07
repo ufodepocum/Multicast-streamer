@@ -1,6 +1,6 @@
 # Ufuk Multicast Streamer
 
-Windows x64 için UDP multicast yayın aracı. Otel ve kurum IPTV ağlarında geçici yedek yayın açmak, multicast hattını test etmek ve TV'lere duyuru yayını göndermek için kullanılabilir. Arayüz Türkçe ve İngilizcedir.
+Windows x64 için UDP multicast yayın aracı.  IPTV ağlarında geçici yedek yayın açmak, Ucretsiz acik IP TV yayinlarini multicast olarak sisteminizde yayinlayabilirsiniz. Multicast hattını test etmek ve TV'lere duyuru yayını göndermek için kullanılabilir. Arayüz Türkçe ve İngilizcedir.
 
 [Windows x64 ZIP indir / Download](https://github.com/ufodepocum/Multicast-streamer/releases/latest)
 
