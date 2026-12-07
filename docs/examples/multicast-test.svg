@@ -23,15 +23,16 @@
 <text x="680.5" y="136" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Durdur</text>
 <rect x="64" y="161" width="684" height="348" rx="5" fill="#14252b" stroke="none"/>
 <rect x="120" y="191" width="570" height="279" rx="2" fill="#294048" stroke="none"/>
-<rect x="160" y="218" width="490" height="20" rx="3" fill="#3b5760" stroke="none"/>
-<rect x="160" y="422" width="490" height="20" rx="3" fill="#3b5760" stroke="none"/>
-<rect x="161" y="263" width="94" height="137" rx="2" fill="#476b79" stroke="none"/>
-<rect x="260" y="263" width="94" height="137" rx="2" fill="#598076" stroke="none"/>
-<rect x="359" y="263" width="94" height="137" rx="2" fill="#6a6c84" stroke="none"/>
-<rect x="458" y="263" width="94" height="137" rx="2" fill="#7b7276" stroke="none"/>
-<rect x="557" y="263" width="94" height="137" rx="2" fill="#605879" stroke="none"/>
-<rect x="276" y="306" width="260" height="48" rx="6" fill="#14252b" stroke="none"/>
-<text x="406" y="337" fill="#e5f0ee" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle">Örnek test görüntüsü</text>
+<rect x="158" y="215" width="71" height="162" fill="#d6d6d6"/>
+<rect x="229" y="215" width="71" height="162" fill="#c8c043"/>
+<rect x="300" y="215" width="71" height="162" fill="#4dc1c5"/>
+<rect x="371" y="215" width="71" height="162" fill="#49b96f"/>
+<rect x="442" y="215" width="71" height="162" fill="#b45ab8"/>
+<rect x="513" y="215" width="71" height="162" fill="#bb5257"/>
+<rect x="584" y="215" width="71" height="162" fill="#526ab5"/>
+<rect x="158" y="377" width="497" height="61" fill="#233941"/>
+<path d="M158 378H655" stroke="#6f9096"/>
+<text x="406" y="411" fill="#e5f0ee" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="middle">UDP multicast test</text>
 <text x="64" y="534" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Multicast yayını oynatılıyor</text>
 <text x="64" y="570" fill="#19292b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Ses düzeyi</text>
 <rect x="149" y="562" width="151" height="4" rx="2" fill="#a6b4b4" stroke="none"/>

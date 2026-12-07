@@ -8,7 +8,11 @@ Windows x64 app for streaming M3U8, direct HTTP(S) media links and local video f
 
 ## Örnek ekranlar / Example views
 
-![Yayın ayarları / Stream settings](docs/examples/yayin-ayarlari.svg)
+Üst panelde **Tek yayın** ve 01–16 numaralı kanal yuvaları yer alır. Örneklerde temsili multicast adresleri kullanılmıştır.
+
+The upper panel lists **Single stream** and channel slots 01–16. The examples use sample multicast addresses.
+
+![Çoklu kanal paneli ve yayın ayarları / Multi-channel panel and stream settings](docs/examples/yayin-ayarlari.svg)
 
 ![Multicast Test ve oynatma kontrolleri / Multicast Test with playback controls](docs/examples/multicast-test.svg)
 
